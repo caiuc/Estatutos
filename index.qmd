@@ -178,7 +178,8 @@ directivos del CAi son los siguientes:
 
 9.  Comité de Representantes de Postgrado: Organismo formado por los
     Representantes de Postgrado del Consejo Académico y la Consejería
-    de Postgrado (quien lo preside).
+    de Postgrado (quien lo preside), la Subconsejería de Postgrado, y
+    la Jefatura de Investigación del Comité Ejecutivo.
 
 10. [Comisiones]{.smallcaps} Las comisiones dependen del Comité
     Ejecutivo y lo ayudan en su gestión. El Comité Ejecutivo puede
@@ -394,6 +395,8 @@ encomiende.
 
     c)  Asistir al Consejo Académico.
 
+    d)  Asistir al Comité de Representantes de Postgrado.
+
 9.  [Cargos opcionales]{.smallcaps} Las funciones de los cargos
     opcionales son definidas por la Presidencia, tal como se señala en la
     parte A del presente artículo.
@@ -478,7 +481,8 @@ encomiende.
     Ciencias de la Ingeniería o al Comité de Doctorado si es del
     Doctorado en Ciencias de la Ingeniería).
 
-7.  Sesionar a los Representantes de Postgrado una vez al mes.
+7.  Sesionar y presidir el Comité de Representantes de Postgrado
+    cuando lo estime pertinente.
 :::
 
 ::: art
@@ -498,6 +502,8 @@ son:
     que pertenece (ya sea al Comité de Magíster, si es del Magíster en
     Ciencias de la Ingeniería o al Comité de Doctorado si es del
     Doctorado en Ciencias de la Ingeniería).
+
+5.  Asistir al Comité de Representantes de Postgrado.
 :::
 
 ::: {#funcionesCALiCC .art}
