@@ -60,7 +60,7 @@ Con el fin de garantizar un espacio seguro, evitar la revictimización y preveni
 3. **Reasignación de tareas:** Modificación de funciones que impliquen contacto directo con la persona afectada.
 4. **Cualquier otra medida pertinente** que el Comité Ejecutivo estime necesaria para resguardar la seguridad y la convivencia, siempre que sea proporcional, fundada y respete los derechos académicos de los involucrados.
 
-**Art. 9:** De acuerdo al **Artículo 34, inciso 9** de los Estatutos, si la Secretaría General de la Universidad o la justicia ordinaria emiten una sanción o sentencia condenatoria, la persona cesará **inmediatamente** en su cargo, aplicándose la inhabilidad permanente para ejercer cargos en el CAi.
+**Art. 9:** De acuerdo al **Artículo 37, inciso 9** de los Estatutos, si la Secretaría General de la Universidad o la justicia ordinaria emiten una sanción o sentencia condenatoria, la persona cesará **inmediatamente** en su cargo, aplicándose la inhabilidad permanente para ejercer cargos en el CAi.
 
 **Art. 10:** Si la situación involucra a estudiantes sin cargo que utilizan las dependencias (salas de estudio, cueva), el CAi aplicará el **Protocolo de Uso de Espacios**, pudiendo suspender temporalmente el derecho de reserva o ingreso si existen riesgos fundados para la convivencia, derivando los antecedentes a la Dirección de Pregrado.
 
