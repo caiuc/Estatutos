@@ -1,6 +1,6 @@
 # Cuerpo de Estatutos CAi
 
-Este repositorio mantiene un historial de cambios transparente de todas las modificaciones y reformas hechas a los estatutos del [Centro de Alumnos de Ingeniería (CAi)](https://cai.cl)) de la [Pontificia Universidad Católica](https://uc.cl/), acorde con el artículo 81 del mismo, al igual que otros documentos que forman parte del cuerpo de estatutos.
+Este repositorio mantiene un historial de cambios transparente de todas las modificaciones y reformas hechas a los estatutos del [Centro de Alumnos de Ingeniería (CAi)](https://cai.cl) de la [Pontificia Universidad Católica](https://uc.cl/), acorde con el artículo 90 del mismo, al igual que otros documentos que forman parte del cuerpo de estatutos.
 
 La versión web de este cuerpo de estatutos se pueden encontrar en [estatutos.cai.cl](https://estatutos.cai.cl).
 

@@ -1,7 +1,7 @@
 ---
 title: Estatuto principal
 subtitle: Centro de Alumnos de Ingeniería
-date-modified: 2026-08-04
+date-modified: 2026-11-21
 lang: es
 format: 
   html: default
@@ -176,7 +176,12 @@ directivos del CAi son los siguientes:
     ejecutivo, y la Consejería de Ingeniería, la Consejería de Postgrado y la Consejería de LiCC.
     Es presidido por la Consejería de Ingeniería.
 
-9.  [Comisiones]{.smallcaps} Las comisiones dependen del Comité
+9.  Comité de Representantes de Postgrado: Organismo formado por los
+    Representantes de Postgrado del Consejo Académico y la Consejería
+    de Postgrado (quien lo preside), la Subconsejería de Postgrado, y
+    la Jefatura de Investigación del Comité Ejecutivo.
+
+10. [Comisiones]{.smallcaps} Las comisiones dependen del Comité
     Ejecutivo y lo ayudan en su gestión. El Comité Ejecutivo puede
     formar las comisiones que estime conveniente durante el período de
     su gestión, informando de ello a los Consejos. A modo de referencia,
@@ -208,7 +213,7 @@ directivos del CAi son los siguientes:
 
     m) Vida Universitaria
 
-9.  [Coordinaciones Generales]{.smallcaps} Alumno regular de la Escuela de
+11.  [Coordinaciones Generales]{.smallcaps} Alumno regular de la Escuela de
     Ingeniería que es designado por el Comité Ejecutivo o las Consejerías Académicas 
     para apoyar o liderar algún área de trabajo del CAi. La designación de una o más
     Coordinaciones Generales debe ser informado al Consejo Generacional y al Consejo Académico,
@@ -306,7 +311,7 @@ encomiende.
 
     a)  Presidir y convocar las reuniones del Comité Ejecutivo y del
         Consejo Generacional. Sin perjuicio de la posibilidad de auto
-        convocatoria de éste último, dispuesto en el artículo [45](#consejoExtraordinario){reference-type="ref" reference="consejoExtraordinario"}. En caso de no encontrarse presente, cualquier persona del Comité Ejecutivo podrá actuar en subrogancia.
+        convocatoria de éste último, dispuesto en el artículo [49](#consejoExtraordinario){reference-type="ref" reference="consejoExtraordinario"}. En caso de no encontrarse presente, cualquier persona del Comité Ejecutivo podrá actuar en subrogancia.
 
     b)  Llevar control de asistencia y someter a aprobación el acta de
         cada Consejo, que se dará por aprobada mediante correo
@@ -376,6 +381,10 @@ encomiende.
 
     c)  Asistir al Consejo Académico.
 
+    d)  Coordinar el vínculo institucional entre el Centro de Alumnos y
+        los Capítulos Estudiantiles Asociados al CAi, salvo que el Comité
+        Ejecutivo designe a otro de sus integrantes para este rol.
+
 8.  [Jefatura de Investigación]{.smallcaps}
 
     a)  Integrar a las políticas académicas de la Escuela la visión de
@@ -385,6 +394,8 @@ encomiende.
     b)  Asistir al Comité de Postgrado.
 
     c)  Asistir al Consejo Académico.
+
+    d)  Asistir al Comité de Representantes de Postgrado.
 
 9.  [Cargos opcionales]{.smallcaps} Las funciones de los cargos
     opcionales son definidas por la Presidencia, tal como se señala en la
@@ -470,7 +481,8 @@ encomiende.
     Ciencias de la Ingeniería o al Comité de Doctorado si es del
     Doctorado en Ciencias de la Ingeniería).
 
-7.  Sesionar a los Representantes de Postgrado una vez al mes.
+7.  Sesionar y presidir el Comité de Representantes de Postgrado
+    cuando lo estime pertinente.
 :::
 
 ::: art
@@ -490,6 +502,8 @@ son:
     que pertenece (ya sea al Comité de Magíster, si es del Magíster en
     Ciencias de la Ingeniería o al Comité de Doctorado si es del
     Doctorado en Ciencias de la Ingeniería).
+
+5.  Asistir al Comité de Representantes de Postgrado.
 :::
 
 ::: {#funcionesCALiCC .art}
@@ -534,6 +548,7 @@ Ingeniería en Ciencia de la Computación en los procesos de Alerta Académica y
 Permanencia Académica. Podrá apoyar a la Consejería de LiCC en la recopilación
 de antecedentes y seguimiento de casos, bajo estricta reserva, conforme a la
 normativa institucional vigente.  
+:::
 
 ::: {#representanteCollege .art}
 **Art. 13**. Las funciones y atribuciones del Representante de College
@@ -628,7 +643,7 @@ de los Representantes Generacionales son:
 6.  Destituir de su cargo a cualquier miembro del Comité Ejecutivo que
     cumpliere con algunas de las causas establecidas como motivo de
     cesación de cargo en el presente estatuto,
-    artículo [34](#permanencia){reference-type="ref"
+    artículo [37](#permanencia){reference-type="ref"
     reference="permanencia"}.
 
 7.  Crear comisiones de trabajo en función de la contingencia o interés del
@@ -714,7 +729,7 @@ son:
     Estatuto principal como sus Apartados.
 
 7.  Reemplazar a la Consejería Académica según lo estipulado en el
-    artículo [34](#permanencia){reference-type="ref"
+    artículo [37](#permanencia){reference-type="ref"
     reference="permanencia"}.
 
 8.  Formular la solicitud de destitución de su cargo a cualquier miembro
@@ -752,7 +767,7 @@ son:
 6.  Destituir de su cargo a todo miembro del Consejo Académico que
     cumpliere con algunas de las causas establecidas como motivo de
     cesación de cargo en el presente estatuto,
-    artículo [34](#permanencia){reference-type="ref"
+    artículo [37](#permanencia){reference-type="ref"
     reference="permanencia"}.
 :::
 
@@ -766,7 +781,7 @@ aprobadas por ambos Consejos son:
 2.  Modificaciones y reformas al presente estatuto de acuerdo a la parte V.
 
 3.  Elección del Comité Ejecutivo del CAi según lo estipulado en el
-    artículo [23](#eleccionesCAi){reference-type="ref"
+    artículo [25](#eleccionesCAi){reference-type="ref"
     reference="eleccionesCAi"},
     inciso [8.](#cierre){reference-type="ref"
     reference="cierre"} del presente estatuto.
@@ -894,9 +909,9 @@ de acuerdo a las siguientes normas:
     cargos se determinen de acuerdo a la votación obtenida por cada
     miembro de la lista). En el caso de presentarse una lista abierta,
     las personas que la integran deberán cumplir con lo requerido por
-    los artículos [24](#requisitosEjecutivo){reference-type="ref"
+    los artículos [26](#requisitosEjecutivo){reference-type="ref"
     reference="requisitosEjecutivo"}
-    y [25](#requisitosPresidente){reference-type="ref"
+    y [27](#requisitosPresidencia){reference-type="ref"
     reference="requisitosPresidente"} de esta sección.
 
 3.  En caso de empate entre candidaturas de una lista abierta, la lista
@@ -1020,7 +1035,7 @@ de acuerdo a las siguientes normas:
     la realización de éstas el primer día de abril. El mismo proceso se
     seguirá en el caso de que se rechace la lista única tanto en las
     elecciones o en los Consejos, según lo estipulado en el
-    artículo [23](#eleccionesCAi){reference-type="ref"
+    artículo [25](#eleccionesCAi){reference-type="ref"
     reference="eleccionesCAi"}.
 
 11. El Comité Ejecutivo deberá publicar en su fichero y página web los
@@ -1047,7 +1062,7 @@ de acuerdo a las siguientes normas:
 
 15. Estudiantes que se encuentren cursando College de Licenciatura en
     Ciencias Naturales y cumplan con lo dispuesto en el
-    artículo [21](#porcentajeMinimo){reference-type="ref"
+    artículo [23](#porcentajeMinimo){reference-type="ref"
     reference="porcentajeMinimo"}, tendrán derecho a votar por Comité
     Ejecutivo y por Consejería Académica de Ingeniería. Aquellos
     estudiantes que sean admisibles para votar deberán inscribirse de
@@ -1322,7 +1337,7 @@ normas:
 
 7.  Para alumnos de College de Licenciatura en Ciencias Naturales que
     cumplan los requisitos del
-    artículo [21](#porcentajeMinimo){reference-type="ref"
+    artículo [23](#porcentajeMinimo){reference-type="ref"
     reference="porcentajeMinimo"}, cada alumno tendrá derecho a votar
     por un candidato a Representante de College durante la elección de
     representantes estudiantiles de College. Es decir, el Representante
@@ -1519,6 +1534,10 @@ alguna de las siguientes razones:
     cargo de representación estudiantil o no cursar ramos del
     currículum.
 
+14. Ser aceptado o participar en un programa de intercambio académico
+    que implique la imposibilidad de ejercer presencialmente las
+    funciones de su cargo durante el período correspondiente.
+
 ::: {.callout-note collapse="true" title="Oficio Interpretativo relacionado"}
 ::: {.content-visible when-format="html"}
 [Oficio Interpretativo 2024](anexos/oficios-interpretativos.html#oi-2024)
@@ -1618,7 +1637,7 @@ designará a aquel candidato que hubiese obtenido la siguiente mayoría no
 electa. En caso de que no existiese o no aceptara, el Representante
 saliente tendrá la posibilidad de proponer un reemplazante al Consejo
 Académico, el que deberá cumplir los requisitos del
-artículo [33](#requisitosRepresentanteCollege){reference-type="ref"
+artículo [36](#requisitosRepresentanteCollege){reference-type="ref"
 reference="requisitosRepresentanteCollege"} y ser aprobado por mayoría
 simple en el Consejo Académico. De ser rechazado el puesto quedará
 vacante. Si el representante que cesa en su cargo hubiere perdido el
@@ -1724,21 +1743,8 @@ miembros del consejo vía correo electrónico con al menos 24 h de
 anticipación.
 :::
 
-::: {#sesionesPostgrado .art}
-**Art. 50**. Los Representantes académicos de Postgrado votarán en las
-sesiones del Consejo Académico de Postgrado, llevándose los respectivos
-resultados al Consejo Académico de Pregrado a través de la Consejería
-correspondiente.
-:::
-
-::: {#votosPostgrado .art}
-**Art. 51**. Vinculado al artículo anterior, los Representantes académicos de
-Postgrado quedan exentos de la pérdida del derecho a voto por ausencia
-en el Consejo Académico de Pregrado.
-:::
-
 ::: {#facultadesPrecide .art}
-**Art. 52**. La facultad de quien presida la sesión comprende:
+**Art. 50**. La facultad de quien presida la sesión comprende:
 
 1.  La de dirigir el debate con amplias facultades, salvo las expresas
     limitaciones consagradas en este estatuto.
@@ -1754,7 +1760,7 @@ en el Consejo Académico de Pregrado.
 :::
 
 ::: {#quorumConsejo .art}
-**Art. 53**. El quórum para llevar a cabo un Consejo debe ser más del
+**Art. 51**. El quórum para llevar a cabo un Consejo debe ser más del
 50% de los Representantes que no hayan perdido su derecho a voto. Además será
 necesaria la presencia de la Consejería de Ingeniería y Jefatura de Docencia o
 Subconsejería de Ingeniería, en el caso del Consejo Académico, y de algún
@@ -1772,7 +1778,7 @@ si ellos no participan en la sesión del Consejo Académico.
 :::
 
 ::: {#duracionConsejosOrdinarios .art}
-**Art. 54**. Las sesiones ordinarias del Consejo durarán un módulo
+**Art. 52**. Las sesiones ordinarias del Consejo durarán un módulo
 académico, extensible a un máximo de dos módulos a través de la 
 siguiente manera:
 
@@ -1791,7 +1797,7 @@ siguiente manera:
 :::
 
 ::: {#cuentasPublicasOrdinarias .art}
-**Art. 55**. La tabla de las sesiones ordinarias de cada Consejo deberá
+**Art. 53**. La tabla de las sesiones ordinarias de cada Consejo deberá
 contemplar ---al menos--- los siguientes puntos:
 
 1.  Cuenta del Comité Ejecutivo
@@ -1808,7 +1814,7 @@ cuerpo de estatutos.
 :::
 
 ::: {#definicionTabla .art}
-**Art. 56**. La tabla de cada sesión del Consejo se considerará cerrada
+**Art. 54**. La tabla de cada sesión del Consejo se considerará cerrada
 pasados los primeros quince minutos de iniciada la sesión. Durante este
 tiempo, así como previo al inicio de la sesión, podrán proponer temas a
 la tabla todos aquellos miembros del Consejo que tengan derecho a voz, y
@@ -1819,7 +1825,7 @@ tabla sin derecho a veto posible.
 :::
 
 ::: {#temaPropuestoAlumnado .art}
-**Art. 57**. Si previo al inicio de una sesión de Consejo o durante los
+**Art. 55**. Si previo al inicio de una sesión de Consejo o durante los
 primeros 15 minutos de esta, el Consejo fuese requerido a discutir,
 pronunciarse y/o votar en torno a un tema en particular, y dicha
 solicitud viniese respaldada por la firma del 5% de los alumnos
@@ -1828,7 +1834,7 @@ incorporada a la tabla.
 :::
 
 ::: {#fijarAsistencias .art}
-**Art. 58**. En la primera sesión ordinaria de cada Consejo:
+**Art. 56**. En la primera sesión ordinaria de cada Consejo:
 
 1.  Se solicitará la disponibilidad horaria de cada miembro del Consejo.
     Esta información será recopilada, de la forma que se estime
@@ -1854,24 +1860,24 @@ incorporada a la tabla.
 
     e)  Difusión de información dentro del Consejo Generacional.
 
-3.  En la primera sesión ordinaria del Consejo Generacional se definirá
-    la comisión de Fiscalización y Estatutos. Dicha comisión presentará
-    una cuenta pública dos a tres veces durante el año (teniendo como
-    mínimo una cada semestre). Deberá tener, por lo menos, cinco
-    Representantes generacionales y un miembro del CAi. También podrán
-    sumarse Representantes académicos a esta comisión. La comisión será
-    liderada por dos miembros de esta.
+3.  En la primera sesión ordinaria del Consejo Generacional y del
+    Consejo Académico se definirá la Comisión de Fiscalización y
+    Estatutos. Dicha comisión presentará una Cuenta Pública dos a
+    tres veces durante el año (teniendo mínimo una cada semestre).
+    Deberá tener, por lo menos, tres Representantes Generacionales,
+    dos Representantes Académicos y un miembro del Comité Ejecutivo
+    del CAi. La comisión será liderada por dos miembros de esta.
 :::
 
 ::: {#cuentasPublicasSemestrales .art}
-**Art. 59**. Al menos una vez al semestre, el Comité Ejecutivo, la
+**Art. 57**. Al menos una vez al semestre, el Comité Ejecutivo, la
 Consejería de Ingeniería, la Consejería de Postgrado y la Consejería
 de LiCC deberán rendir una cuenta de las labores efectuadas en el 
 transcurso de su período.
 :::
 
 ::: {#presupuestoEjecutivo .art}
-**Art. 60**. En la sesión ordinaria de cada Consejo correspondiente al
+**Art. 58**. En la sesión ordinaria de cada Consejo correspondiente al
 mes de marzo, la Jefatura de Finanzas del CAi deberá presentar un
 presupuesto estimado para su gestión, que explicite los ingresos y
 egresos esperados para el año académico. Este presupuesto debe
@@ -1881,7 +1887,7 @@ Este presupuesto no debe considerarse vinculante.
 :::
 
 ::: {#votacioncesConsejo .art}
-**Art. 61**. Toda votación se realizará de forma oral, salvo que quien
+**Art. 59**. Toda votación se realizará de forma oral, salvo que quien
 presida la sesión o la tercera parte del Consejo determine que se haga
 en forma escrita, nominal y simultánea. Para efectos de votación, se
 considerará lo siguiente:
@@ -1901,8 +1907,8 @@ considerará lo siguiente:
 
 2.  Tratándose del Consejo Académico:
 
-    -   Cada Representante o dupla de major, especialidad o centro tendrá un
-        voto.
+    -   Cada Representante o dupla de Major, Especialidad, centro o
+        Postgrado tendrá derecho a voto.
 
     -   La persona Representante de la primera y la segunda generación que se
         encuentre representando en dicha oportunidad a su generación
@@ -1921,10 +1927,6 @@ considerará lo siguiente:
     -   La Subconsejería de Ingeniería tendrá un voto en caso que la
         Jefatura de Docencia no esté presente.
 
-    -   Las personas representantes de postgrado en su conjunto tendrán
-        3 votos, en ningún caso se podrá acumular más de un voto por
-        representante.
-
     -   Cada Representante o dupla de la Licenciatura en Ingeniería en
         Ciencias de la Computación tendrá un voto.
 
@@ -1937,24 +1939,24 @@ considerará lo siguiente:
 :::
 
 ::: {#quorumMinimoVotacion .art}
-**Art. 62**. El quórum mínimo para realizar cualquier votación será el
+**Art. 60**. El quórum mínimo para realizar cualquier votación será el
 50% de los votos posibles.
 :::
 
 ::: {#esquemaVotacion .art}
-**Art. 63**. Toda moción sometida a votación se aprobará por simple
+**Art. 61**. Toda moción sometida a votación se aprobará por simple
 mayoría de los votos presentes, salvo que en este Estatuto se
 especifique lo contrario. En caso de empate, la decisión final recae
 sobre quien presida la sesión.
 :::
 
 ::: {#quorumCalificado .art}
-**Art. 64**. Las votaciones que requieran quórum calificado, serán
+**Art. 62**. Las votaciones que requieran quórum calificado, serán
 aprobadas por dos tercios de los votos presentes.
 :::
 
 ::: {#votacionMovilizacionParo .art}
-**Art. 65**. Las votaciones para decidir la participación en paros o
+**Art. 63**. Las votaciones para decidir la participación en paros o
 actividades que alteren el funcionamiento normal de la Escuela deberán
 ser tomadas en el Consejo Generacional y requerirán quórum calificado de
 la forma en que se especifica en este Estatuto. En caso de decidir la
@@ -1965,7 +1967,7 @@ votación.
 :::
 
 ::: {#votacionExterna .art}
-**Art. 66**. En los casos en que los resultados de votaciones deban ser
+**Art. 64**. En los casos en que los resultados de votaciones deban ser
 llevados ante organismos externos al CAi, dicha votación deberá ser
 llevada a cabo por el Consejo Generacional. Esta se presentará en la
 misma proporción original, redondeando al entero más cercano. Si por
@@ -1985,7 +1987,7 @@ derecho a voto propio, solo serán válidos los votos de los Representantes.
 :::
 
 ::: {#definicionPoder .art}
-**Art. 67**. Cualquier miembro del Consejo podrá delegar en otro alumno
+**Art. 65**. Cualquier miembro del Consejo podrá delegar en otro alumno
 regular de la Escuela de Ingeniería su voz y su voto para una sesión
 determinada de dicho consejo mediante un poder escrito. Este poder
 deberá ser entregado a la Secretaría General antes del inicio de la sesión
@@ -1998,14 +2000,14 @@ asistencia solo si está presente la persona a quien ha sido otorgado.
 :::
 
 ::: {#maxPoderesRecibidos .art}
-**Art. 68**. Ningún alumno podrá acumular más de un poder a su nombre
+**Art. 66**. Ningún alumno podrá acumular más de un poder a su nombre
 para una misma sesión. En caso de presentarse dos o más a nombre de una
 misma persona, solo será válido el que primero haya aceptado en el curso
 de la sesión.
 :::
 
 ::: {#maxPoderesEmitidos .art}
-**Art. 69**. Un Representante no podrá presentar un poder más de dos veces en
+**Art. 67**. Un Representante no podrá presentar un poder más de dos veces en
 su período para las sesiones ordinarias. En caso de votación en las
 sesiones extraordinarias, los Representantes podrán, adicionalmente a lo
 anterior, dejar a lo más dos poderes simples durante su período. Esta
@@ -2013,7 +2015,7 @@ anterior, dejar a lo más dos poderes simples durante su período. Esta
 Consejo si durante el período de los Representantes en ejercicio se hubiese
 celebrado más de diez Consejos Extraordinarios. En el caso de los
 poderes de reemplazo, según el
-artículo [63](#definicionPoder){reference-type="ref"
+artículo [65](#definicionPoder){reference-type="ref"
 reference="definicionPoder"}, los Representantes poseen un máximo de dos
 poderes para sesiones ordinarios y dos para las sesiones
 extraordinarias, independientes de los poderes que envían cuando no
@@ -2023,7 +2025,7 @@ asisten a las sesiones.
 ### Sobre las sesiones del Consejo Generacional {#sobre-las-sesiones-del-consejo-generacional .unnumbered}
 
 ::: art
-**Art. 70**. Las Consejerías Territoriales ---por la función de
+**Art. 68**. Las Consejerías Territoriales ---por la función de
 representantes del alumnado de Ingeniería ante el consejo ejecutivo y de
 federación que el estatuto FEUC les confiere--- son reconocidos como
 participantes del Consejo Generacional sin derecho a voto, por lo cual,
@@ -2044,7 +2046,7 @@ siguientes facultades y derechos:
 ### Sobre las sesiones del Consejo Académico {#sobre-las-sesiones-del-consejo-académico .unnumbered}
 
 ::: art
-**Art. 71**. Para el correcto funcionamiento del Consejo Académico se
+**Art. 69**. Para el correcto funcionamiento del Consejo Académico se
 elegirá un Secretario Académico de entre los Representantes. Será un cargo de
 duración semestral y será elegido por mayoría absoluta de los miembros
 del Consejo durante la primera sesión del Consejo y en el Consejo
@@ -2068,7 +2070,7 @@ responsabilidad del Secretario General.
 ## IV. Funcionamiento y apartados
 
 ::: {#definicionApartados .art}
-**Art. 72**. Los Estatutos del Centro de Alumnos de Ingeniería pueden
+**Art. 70**. Los Estatutos del Centro de Alumnos de Ingeniería pueden
 ser complementados con Reglamentos y Protocolos para regular formalmente
 aspectos particulares del CAi y de la vida en la Escuela. Estos
 Apartados Oficiales constituirán junto a los Estatutos el denominado
@@ -2089,12 +2091,12 @@ Cuerpo de Estatutos, el cual funcionará de la siguiente forma:
     Su cumplimiento es fiscalizable para contribuir a una mejor gestión,
     pero por sí solo no es vinculante a un motivo de cesación del cargo
     de acuerdo al artículo
-    [34](#ceseCargo){reference-type="ref"
+    [37](#ceseCargo){reference-type="ref"
     reference="ceseCargo"}.
 
 4.  Los Apartados deberán ser creados y modificados según la forma
     estipulada para este caso en el artículo
-    [89](#normaReforma){reference-type="ref"
+    [92](#normaReforma){reference-type="ref"
     reference="normaReforma"}.
 
 5.  Los Apartados están bajo jurisdicción de los Estatutos, en cuanto
@@ -2107,7 +2109,7 @@ Cuerpo de Estatutos, el cual funcionará de la siguiente forma:
 ### Sobre el Tribunal Calificador de Elecciones {#sobre-el-tribunal-calificador-de-elecciones .unnumbered}
 
 ::: {#definicionTRICEL .art}
-**Art. 73**. El Tribunal Calificador de Elecciones, en adelante TRICEL,
+**Art. 71**. El Tribunal Calificador de Elecciones, en adelante TRICEL,
 será el organismo encargado de implementar y supervisar todo proceso
 eleccionario o de sufragio universal a nivel de CAi. Se regirá por un
 Apartado propio denominado "Reglamento TRICEL CAi", en el cual se
@@ -2124,7 +2126,7 @@ siguiente momento:
 :::
 
 ::: {#funcionesTRICEL .art}
-**Art. 74**. Las funciones del TRICEL son:
+**Art. 72**. Las funciones del TRICEL son:
 
 1.  Velar por el cumplimiento de las normas estatutarias y
     reglamentarias en el respectivo proceso eleccionario. Deberá
@@ -2157,7 +2159,7 @@ siguiente momento:
 :::
 
 ::: {#composicionTRICEL .art}
-**Art. 75**. El TRICEL estará compuesto por los siguientes miembros:
+**Art. 73**. El TRICEL estará compuesto por los siguientes miembros:
 
 1.  Cualquier miembro del Comité Ejecutivo, el cual será electo de la
     forma en que este lo estime conveniente. Dicho miembro presidirá el
@@ -2181,102 +2183,131 @@ siguiente momento:
 ### Sobre iniciativas estudiantiles CAi {#sobre-iniciativas-estudiantiles-cai .unnumbered}
 
 ::: art
-**Art. 76**. Se entiende por iniciativa estudiantil asociada al Centro
-de Alumnos de Ingeniería como una agrupación de personas organizada, con
-un mismo fin desde y/o para la comunidad de Ingeniería UC. Para que una
-agrupación de estudiantes sea considerada una iniciativa estudiantil
-asociada al Centro de Alumnos de Ingeniería (se hará referencia a estas
-como iniciativas estudiantiles CAi) debe explicitar mediante un
-documento presentado al CAi todo lo que está especificado en el Apartado 
-de las Iniciativas Estudiantiles CAi.
+**Art. 74**. Se entiende por iniciativa estudiantil asociada al
+Centro de Alumnos de Ingeniería, desde ahora Iniciativa Estudiantil
+CAi, como una agrupación de personas organizada hacia una misión y
+visión de interés general o beneficencia social, desde y/o hacia
+la comunidad de la Escuela de Ingeniería UC.
+
+Esta asociación se entiende como un reconocimiento oficial por
+parte del CAi a la Iniciativa Estudiantil, pero no le otorga al
+CAi soberanía sobre esta.
+
+La finalidad de estas organizaciones, como sus deberes y garantías,
+se encuentran en el apartado de Iniciativas Estudiantiles.
 :::
 
 ::: art
-**Art. 77**. Las especificaciones de la iniciativa estudiantil CAi
-deberán ser entregadas una vez al año al Centro de Alumnos de Ingeniería
-durante la segunda semana de clases del primer semestre del período académico, 
-incluso para iniciativas estudiantiles ya asociadas al CAi.
+**Art. 75**. Para que una agrupación sea considerada una Iniciativa
+Estudiantil CAi, esta deberá entregar al CAi un documento de
+inscripción una vez al año, a lo más al quinto día hábil del primer
+semestre del período académico, incluso para iniciativas
+estudiantiles ya asociadas al CAi.
+
+En esta inscripción, se debe explicitar todo lo solicitado en el
+artículo 2 del apartado de Iniciativas Estudiantiles.
+
+Además, al menos un 30% (aproximado al número entero más cercano)
+del equipo encargado de la iniciativa debe pertenecer a la
+Escuela de Ingeniería.
 :::
 
 ::: art
-**Art. 78**. Las especificaciones deberán ser revisadas por un miembro
-del Comité Ejecutivo y un representante de cada consejo y aprobadas o
-rechazadas en un plazo de cinco días hábiles después de que se hayan
-entregado las especificaciones. En caso de que estas sean rechazadas, se
-le dará a la iniciativa estudiantil CAi un plazo de dos días hábiles para
-entregar un nuevo documento, el cual deberá ser revisado en los próximos
-tres días hábiles. En caso de que se rechace de nuevo las especificaciones,
-la agrupación de personas no será considerada como una iniciativa
-estudiantil del Centro de Alumnos de Ingeniería, por lo que no podrá
-participar en los presupuestos participativos ni en las oficinas concursables.
-El fin de esta verificación es tener catalogadas las iniciativas estudiantiles
-asociadas al CAi con un formato completo y consistente, y no pretende
-otorgar al CAi soberanía sobre las iniciativas estudiantiles CAi.
+**Art. 76**. Las especificaciones deberán ser revisadas por un
+comité corrector presidido por un miembro del Comité Ejecutivo,
+o Jefatura de Iniciativas Estudiantiles, y compuesto por un mínimo
+de otros 2 miembros elegidos por la presidencia de este comité.
+
+Estas especificaciones deben ser aprobadas o rechazadas en un
+plazo de cinco días hábiles después de que se hayan entregado
+las especificaciones.
+
+En caso de que estas sean rechazadas, se le dará a la agrupación
+un plazo de dos días hábiles para entregar un nuevo documento,
+el cual deberá ser revisado en los próximos tres días hábiles.
+
+En caso de que se rechacen de nuevo las especificaciones, la
+agrupación de personas no será considerada como una iniciativa
+estudiantil del Centro de Alumnos de Ingeniería, por lo que no
+podrá participar en los presupuestos participativos ni en las
+oficinas concursables.
+
+El fin de esta verificación es tener catalogadas las iniciativas
+estudiantiles asociadas al CAi con un formato completo y
+consistente, y no pretende otorgar al CAi soberanía sobre la
+Iniciativa Estudiantil CAi.
 :::
 
 ### Sobre el Presupuesto Participativo {#sobre-el-presupuesto-participativo .unnumbered}
 
 ::: {#definicionPParticipativo1 .art}
-**Art. 79**. El CAi debe considerar en su gestión la aplicación de la
-metodología de Presupuesto Participativo, la cual consiste en asignar
-recursos mediante votación directa del alumnado a iniciativas
-estudiantiles CAi, como las mencionadas en el
-artículo [3](#finalidadesCAi){reference-type="ref"
-reference="finalidadesCAi"},
-incisos [2.](#social){reference-type="ref" reference="social"}
-y [3.](#cultural){reference-type="ref" reference="cultural"}. El
-Presupuesto Participativo CAi se define de la siguiente manera:
+**Art. 77**. El CAi debe considerar en su gestión la aplicación
+de la metodología de Presupuesto Participativo, la cual consiste
+en asignar recursos mediante votación directa del alumnado a
+Iniciativas Estudiantiles CAi, como las mencionadas en el
+artículo 3, incisos 2 y 3. El Presupuesto Participativo CAi se
+define de la siguiente manera:
 
-1.  Consiste en un monto igual o mayor al 10% de los ingresos fijos que
-    reciba el CAi por parte del Decanato. El Comité Ejecutivo será quien
-    proponga el monto exacto, de acuerdo a lo anterior, para ser
-    ratificado por mayoría absoluta del Consejo Generacional, al menos
-    cinco días hábiles antes de iniciarse el proceso de inscripción.
+1. Únicamente las iniciativas estudiantiles CAi pueden postular
+   a este proceso. Si la cantidad de postulantes es menor o
+   igual a 8, se aceptarán que máximo 7 iniciativas estudiantiles
+   vayan a votación. En caso de que la cantidad de postulantes
+   sea mayor o igual a 9, irá el 75% (aproximado al número entero
+   más cercano) a votación. En cualquier caso, de existir
+   preselección, esta corresponderá a una persona del Comité
+   Ejecutivo que debe guiarse por el artículo 6 y artículo 7
+   del Apartado de las Iniciativas Estudiantiles CAi.
 
-2.  Participarán como votantes solo los estudiantes de la Escuela de
-    Ingeniería de la Pontificia Universidad Católica de Chile, según se
-    definen en el artículo [21](#porcentajeMinimo){reference-type="ref"
-    reference="porcentajeMinimo"}. En cuanto a las iniciativas
-    estudiantiles postulantes, la mayoría de su equipo deberá cumplir
-    con la condición anterior.
+2. Consiste en un monto igual o mayor al 10% de los ingresos
+   fijos que reciba el CAi por parte del Decanato. El Comité
+   Ejecutivo será quien proponga el monto exacto, de acuerdo
+   a lo anterior, para ser ratificado por mayoría absoluta
+   del Consejo Generacional, al menos cinco días hábiles
+   antes de iniciarse el proceso de inscripción.
 
-3.  Sin perjuicio de lo anterior, más especificaciones del proceso serán
-    estipulados en el Apartado denominado *"Reglamento del Presupuesto
-    Participativo CAi"*.
+3. Participarán como votantes solo los estudiantes de la Escuela
+   de Ingeniería de la Pontificia Universidad Católica de Chile,
+   según se definen en el artículo 23. En cuanto a las
+   iniciativas estudiantiles postulantes, la mayoría de su
+   equipo deberá cumplir con la condición anterior.
+
+Sin perjuicio de lo anterior, más especificaciones del proceso
+serán estipuladas en el Apartado denominado "Reglamento del
+Presupuesto Participativo CAi".
 :::
 
 ::: {#definicionPParticipativo2 .art}
-**Art. 80**. El Presupuesto Participativo CAi se asignará de acuerdo a
-los resultados de una elección a realizarse simultáneamente con la de
-Representantes. El proceso será análogo y paralelo al estipulado en el
-artículo [31](#definicionesRepresentantes){reference-type="ref"
-reference="definicionesRepresentantes"} y el dinero
-será exigible por los ganadores de acuerdo a las reglas del proceso.
-Para ello, serán especificados en el Reglamento del Presupuesto
-Participativo los siguientes puntos:
+**Art. 78**. El Presupuesto Participativo CAi se asignará de
+acuerdo a los resultados de una elección a realizarse
+simultáneamente con la de Representantes. El proceso será
+análogo y paralelo al estipulado en el artículo 34 y el
+dinero será exigible por los ganadores de acuerdo a las
+reglas del proceso.
 
-1.  Los requisitos de postulación, tanto formales como de presentación
-    de la iniciativa estudiantil CAi.
+Para ello, serán especificados en el Reglamento del
+Presupuesto Participativo los siguientes puntos:
 
-2.  Las posibles categorías y la consiguiente subdivisión del monto en
-    porcentajes.
+1. Los requisitos de postulación, tanto formales como de
+   presentación de la iniciativa estudiantil CAi.
 
-3.  Todas las iniciativas estudiantiles CAi pueden postular en este
-    proceso. Si la cantidad de postulantes es menor o igual a 8, se aceptarán
-    que máximo 7 iniciativas estudiantiles vayan a votación, en caso de que la
-    cantidad de postulantes sea mayor o igual a 9, irá el 75 % (aproximado al 
-    número al número entero más cercano) a votación. En cualquier caso, de existir 
-    pre-selección, esta corresponderá a una persona del Comité Ejecutivo que debe 
-    guiarse por el artículo 6 y artículo 7 del Apartado de las Iniciativas 
-    Estudiantiles CAi.
+2. Las posibles categorías de evaluación y criterios de
+   corrección, según lo estipulado en el artículo 6 del
+   apartado de Iniciativas Estudiantiles.
 
-4.  El número de iniciativas estudiantiles CAi ganadores y la forma de
-    repartición de acuerdo al resultado de la elección.
+3. La conformación del comité de corrección, acorde al
+   artículo 7 del apartado de Iniciativas Estudiantiles.
 
-5.  Las fechas, plazos y metodología para el proceso de entrega de
-    informe(s) y de rendición. En cualquier caso, el proceso de
-    rendición debe cerrarse antes de comenzar el mes de diciembre del
-    año respectivo.
+4. La metodología de repartición del monto de acuerdo a
+   los resultados de la elección.
+
+5. Monto mínimo y máximo que se puede solicitar a la hora
+   de postular.
+
+6. Las fechas, plazos y metodología para el proceso de
+   entrega de informe(s) y de rendición. En cualquier caso,
+   el proceso de rendición debe cerrarse antes de comenzar
+   el mes de diciembre del año respectivo y previo al
+   cambio de mando del CAi en ejercicio.
 
 ::: {.callout-note collapse="true" title="Oficios Interpretativos relacionados"}
 ::: {.content-visible when-format="html"}
@@ -2291,9 +2322,9 @@ Participativo los siguientes puntos:
 :::
 
 ::: {#sancionesPParticipativo .art}
-**Art. 81**. Cualquier iniciativa estudiantil CAi ganadora que no
+**Art. 79**. Cualquier iniciativa estudiantil CAi ganadora que no
 cumpliese con lo estipulado en el artículo
-[75](#definicionPParticipativo1){reference-type="ref"
+[77](#definicionPParticipativo1){reference-type="ref"
 reference="definicionPParticipativo1"},
 será vetado por tres años, previa aprobación por mayoría absoluta del
 Consejo Generacional.\
@@ -2310,28 +2341,44 @@ egresos que corresponda de acuerdo a los criterios anteriores.
 ### Sobre las Oficinas Concursables {#sobre-las-oficinas-concursables .unnumbered}
 
 ::: art
-**Art. 82**. El Centro de Alumnos tiene la obligación de abrir un
-proceso de postulación a las oficinas que tengan disponibles para las
-iniciativas estudiantiles CAi. Esta instancia se debe iniciar una vez
-que haya finalizado el proceso de presupuesto participativo, con opción
-de abrirse una segunda instancia para el segundo semestre, como se
-señala en el artículo 9 y 10 del Apartado de las Iniciativas
-Estudiantiles CAi.
+**Art. 80**. El Centro de Alumnos tiene la obligación de abrir
+un proceso de postulación a las oficinas que tengan disponibles
+para las iniciativas estudiantiles CAi, al igual que para el
+uso compartido de su bodega.
 
-1.  Solo las iniciativas estudiantiles asociadas al Centro de Alumnos de
-    Ingeniería del año presente pueden participar de este proceso.
+La postulación a estos beneficios se debe iniciar una vez que
+haya finalizado el proceso de presupuesto participativo, con
+opción de abrirse una segunda instancia para el segundo
+semestre, como se señala en el artículo 8 y 9 del Apartado
+de las Iniciativas Estudiantiles CAi.
 
-2.  El detalle de todo el proceso está estipulado en el Apartado de las
-    Iniciativas Estudiantiles CAi.
+1. Solo las Iniciativas Estudiantiles CAi del año presente
+   pueden participar de este proceso.
 
-3.  La cantidad de oficinas disponibles queda sujeta al CAi del año
-    presente.
+2. El detalle de todo el proceso estará estipulado en el
+   "Reglamento de Postulación a Oficinas y Bodega".
+
+3. La cantidad de oficinas y espacios en bodega disponibles,
+   como su asignación, queda sujeta al CAi del año presente.
 :::
+
+**Art. 81**. []{#finalidadOficinasConcursables}
+El fin de las oficinas concursables es tener un espacio donde
+las iniciativas estudiantiles desarrollen actividades
+relacionadas a la iniciativa, es decir, no se podrá usar las
+oficinas únicamente para reuniones (para eso el Centro de
+Alumnos dispone de una sala de reuniones), ni tampoco como
+bodega (el Centro de Alumnos dispone de una bodega para ese
+fin).
+
+El uso de estos espacios deberá estar normado dentro del
+"Reglamento de convivencia y uso de espacios" mencionado
+en el artículo 1 del apartado de Iniciativas Estudiantiles.
 
 ### Sobre Capítulos Estudiantiles {#sobre-capítulos-estudiantiles .unnumbered}
 
 ::: art
-**Art. 83**. Para que una agrupación de estudiantes sea considerada un
+**Art. 82**. Para que una agrupación de estudiantes sea considerada un
 capítulo estudiantil asociado al Centro de Alumnos de Ingeniería debe
 explicitar mediante un documento presentado al CAi lo siguiente:
 
@@ -2350,7 +2397,7 @@ explicitar mediante un documento presentado al CAi lo siguiente:
     miembros deben estar cursando el Major o Articulación del segundo
     ciclo o licenciado del major previamente declarado y ser alumnos
     regulares de la Escuela de Ingeniería o bien alumnos de College que
-    cumplan con los requisitos explicitados en el artículo [33](#requisitosRepresentanteCollege){reference-type="ref"
+    cumplan con los requisitos explicitados en el artículo [36](#requisitosRepresentanteCollege){reference-type="ref"
 reference="requisitosRepresentanteCollege"}. Ningún
     integrante de la coordinación puede tener faltas a la ética mayores,
     tales como está determinado por la Dirección de Pregrado de
@@ -2358,18 +2405,22 @@ reference="requisitosRepresentanteCollege"}. Ningún
 :::
 
 ::: art
-**Art. 84**. El capítulo estudiantil deberá tener al menos un Representante
+**Art. 83**. El capítulo estudiantil deberá tener al menos un Representante
 de Major y/o Especialidad electo en cada período como miembro activo de
 la agrupación. Debe asistir a las reuniones que convoque la
 coordinación.
 :::
 
 ::: {#inscripcionCapitulos .art}
-**Art. 85**. El documento al que se hace referencia en el Art. 79. del
-capítulo estudiantil deberá ser entregado una vez al año al encargado de
-los capítulos del Centro de Alumnos de Ingeniería a más tardar dos
-semanas después de las elecciones de Representantes. Esto incluye tanto a los
-nuevos como actuales capítulos asociados al CAi.
+**Art. 84**. El documento del capítulo estudiantil al que se
+hace referencia en el artículo 82 deberá ser entregado una
+vez al año a la Jefatura de Docencia, o al integrante del
+Comité Ejecutivo a cargo de los Capítulos Estudiantiles,
+en caso de existir, a más tardar dos semanas después de
+las elecciones de Representantes.
+
+Esto incluye tanto a los nuevos como actuales capítulos
+asociados al CAi.
 
 ::: {.callout-note collapse="true" title="Oficio Interpretativo relacionado"}
 ::: {.content-visible when-format="html"}
@@ -2382,30 +2433,38 @@ nuevos como actuales capítulos asociados al CAi.
 :::
 
 ::: art
-**Art. 86**. En caso de que Representantes cesen del cargo y no queden
+**Art. 85**. En caso de que Representantes cesen del cargo y no queden
 miembros del Consejo Académico participando en el capítulo, este dejará
 de ser reconocido por el CAi hasta que un nuevo Representante asuma el cargo.
 :::
 
 ::: art
-**Art. 87**. Las especificaciones deberán ser revisadas por la Jefatura
-de Docencia, un integrante de la Consejería Académica de Ingeniería y un Representante de cada
-consejo y aprobadas o rechazadas en un plazo de cinco días hábiles
-después de que se haya acabado el plazo para entregar las
-especificaciones. En caso de que estas sean rechazadas, se dará al
-capítulo estudiantil un plazo de dos días hábiles para entregar un nuevo
-documento, el cual deberá ser revisado en los próximos tres días hábiles.
-En caso de que se rechacen nuevamente las especificaciones, la
-agrupación no será considerada como un capítulo estudiantil del Centro
-de Alumnos de Ingeniería. El fin de esta verificación es tener
-catalogados los capítulos asociados al CAi con un formato completo y
-consistente, y no pretende otorgar al CAi soberanía sobre los capítulos.
+**Art. 86**. Las especificaciones deberán ser revisadas por
+la Jefatura de Docencia (o el integrante del Comité Ejecutivo
+a cargo de los Capítulos Estudiantiles, en caso de existir),
+un integrante de la Consejería Académica de Ingeniería y un
+Representante de cada consejo, y aprobadas o rechazadas en
+un plazo de cinco días hábiles después de que se haya acabado
+el plazo para entregar las especificaciones.
+
+En caso de que estas sean rechazadas, se dará al capítulo
+estudiantil un plazo de dos días hábiles para entregar un
+nuevo documento, el cual deberá ser revisado en los próximos
+tres días hábiles.
+
+En caso de que se rechacen nuevamente las especificaciones,
+la agrupación no será considerada como un capítulo estudiantil
+del Centro de Alumnos de Ingeniería.
+
+El fin de esta verificación es tener catalogados los capítulos
+asociados al CAi con un formato completo y consistente, y no
+pretende otorgar al CAi soberanía sobre los capítulos.
 :::
 
 ### Sobre el Protocolo Ambiental {#sobre-el-protocolo-ambiental .unnumbered}
 
 ::: {#definicionProtocoloAmbiental .art}
-**Art. 88**. El Comité Ejecutivo del CAi realiza actividades y gestiones
+**Art. 87**. El Comité Ejecutivo del CAi realiza actividades y gestiones
 que tienen un impacto ambiental en la comunidad que lo rodea. Por lo
 mismo, deberá preocuparse de minimizar este impacto en cualquier
 circunstancia, en la medida de lo posible según sus facultades y
@@ -2417,7 +2476,7 @@ mínimos a considerar y cumplir.
 ### Sobre el Protocolo de Uso de Espacios y Equipos {#sobre-el-protocolo-de-uso-de-espacios-y-equipos .unnumbered}
 
 ::: {#definicionProtocoloEspacios .art}
-**Art. 89**. El Comité Ejecutivo del CAi es también responsable del buen
+**Art. 88**. El Comité Ejecutivo del CAi es también responsable del buen
 uso de los espacios de la comunidad de Ingeniería, lo cual ha sido
 validado por la Escuela de Ingeniería. Los espacios son de la comunidad
 y están disponibles para que sus miembros los utilicen, pero siempre en
@@ -2431,7 +2490,7 @@ solicitud y gestión de espacios.
 ### Sobre el Protocolo de Transparencia {#sobre-el-protocolo-de-transparencia .unnumbered}
 
 ::: {#definicionProtocoloTransparencia .art}
-**Art. 90**. El CAi es una institución que busca realizar en sus
+**Art. 89**. El CAi es una institución que busca realizar en sus
 diferentes organismos una gestión responsable y transparente con sus
 representados y la comunidad en general. No se entenderá transparencia
 como la publicación de información privada, sino como la preocupación
@@ -2459,7 +2518,7 @@ elementos, formas y criterios que guían una gestión transparente.
 ## V. Reformas
 
 ::: art
-**Art. 91**. Se deberá mantener un historial de cambios y propuestas,
+**Art. 90**. Se deberá mantener un historial de cambios y propuestas,
 tanto aprobadas como rechazadas, de los estatutos en la plataforma
 GitHub (https://github.com/centro-de-alumnos-de-ingenieria/Estatutos).
 La administración de este historial será responsabilidad del Secretario
@@ -2469,12 +2528,12 @@ detallándolos de la mejor manera posible.
 :::
 
 ::: art
-**Art. 92**. Estos estatutos son de carácter rígido e inapelable, es
+**Art. 91**. Estos estatutos son de carácter rígido e inapelable, es
 decir, no se aceptan excepciones, solo reformas.
 :::
 
 ::: {#normaReforma .art}
-**Art. 93**. Cualquier posible reforma al presente Cuerpo de Estatutos
+**Art. 92**. Cualquier posible reforma al presente Cuerpo de Estatutos
 deberá seguir las siguientes normas:
 
 1.  Deberá ser tratada, discutida y votada ampliamente en el Consejo
@@ -2502,7 +2561,11 @@ deberá seguir las siguientes normas:
     reformas entrarán en vigencia a partir de un mes después de la
     publicación de esta.
 
-5.  El Secretario General tendrá la responsabilidad de publicar los
+5.  En el caso de los Oficios Interpretativos, podrán ser
+    eliminados mediante acuerdo de la mayoría absoluta del
+    total de los votos posibles del Consejo Generacional.
+
+6.  El Secretario General tendrá la responsabilidad de publicar los
     cambios respectivos y de actualizar el presente Cuerpo de Estatutos
     a más tardar dos días hábiles una vez aprobado.
 :::

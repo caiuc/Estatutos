@@ -19,7 +19,7 @@ other-links:
 
 **Art. 2** Los Capítulos Estudiantiles CAi deberán desarrollar actividades orientadas al fortalecimiento académico, profesional, técnico, de extensión, o de pertenencia de la comunidad estudiantil de el o los programas de estudio a los cuales están vinculados.
 
-**Art. 3** Para que una agrupación sea considerada un Capítulo Estudiantil CAi, deberá cumplir con las especificaciones establecidas en los Art. 83, Art. 84. Art. 85 y Art. 86 del Cuerpo Principal de Estatutos del Centro de Alumnos de Ingeniería. El cumplimiento de dichas especificaciones será revisado en conformidad por lo declarado en el Art. 83.
+**Art. 3** Para que una agrupación sea considerada un Capítulo Estudiantil CAi, deberá cumplir con las especificaciones establecidas en los Art. 82, Art. 83. Art. 84 y Art. 85 del Cuerpo Principal de Estatutos del Centro de Alumnos de Ingeniería. El cumplimiento de dichas especificaciones será revisado en conformidad por lo declarado en el Art. 86.
 
 ## II. Derechos, deberes y garantías
 
@@ -28,7 +28,7 @@ other-links:
 1. Ser reconocidos institucionalmente por el CAi.
 2. Participar y/o colaborar en actividades realizadas por el CAi.
 3. Solicitar difusión de actividades mediante los canales oficiales del CAi. La gestión de dicha difusión quedará a criterio de la Jefatura de Docencia, o por el integrante del Comité Ejecutivo a cargo de los Capítulos Estudiantiles.
-4. Ser representados ante el Consejo Académico CAi por sus Representantes Académicos asociados, conforme al Artículo 15 del Estatuto principal.
+4. Ser representados ante el Consejo Académico CAi por sus Representantes Académicos asociados, conforme al Artículo 17 del Estatuto principal.
 5. Participar de instancias de coordinación o informativas convocadas por la Consejería Académica de Ingeniería o la Jefatura de Docencia. En caso de tener otro integrante del Comité Ejecutivo a cargo de los Capítulos Estudiantiles, esa persona también podrá convocar estas instancias.
 
 **Art. 5** Los deberes de los Capítulos Estudiantiles CAi son los siguientes:
@@ -50,3 +50,16 @@ other-links:
 **Art. 7** Deberá existir una constante coordinación entre los Capítulos Estudiantiles y sus Representantes Académicos vinculados, manteniendo una comunicación constante y fluida. En caso de existir una situación de conflicto entre el Capítulo y un representante asociado, el caso deberá ser informado a la Consejería Académica de Ingeniería, quien deberá tomar un rol de mediación entre los involucrados.
 
 **Art. 8** Los Capítulos Estudiantiles CAi podrán presentar propuestas, inquietudes o puntos en tabla al Consejo Académico a través de sus Representantes Académicos asociados o de la Consejería Académica de Ingeniería.
+
+
+---
+
+**Aprobado por Consejo Generacional y Académico del Centro de Alumnos de Ingeniería UC**
+
+Elaborado por Comisión de Estatutos del CAi 2026:
+
+- Matías Muñoz, *Consejero Académico de Pregrado*
+- Magdalena Schwarz, *Subconsejera Académica de Pregrado*
+- Sergio Mangianti, *Jefatura de Docencia CAi*
+
+*27 de octubre de 2026*

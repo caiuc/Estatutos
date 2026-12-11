@@ -16,7 +16,7 @@ other-links:
 
 ## 1. Disposiciones Generales
 
-**Art. 1** El presente protocolo tiene por objeto estandarizar los plazos, formatos y medios por los cuales el CAi pondrá a disposición del cuerpo estudiantil la información relativa a su gestión, asegurando el cumplimiento del principio de transparencia activa y pasiva estipulado en el Artículo 86 de los Estatutos.
+**Art. 1** El presente protocolo tiene por objeto estandarizar los plazos, formatos y medios por los cuales el CAi pondrá a disposición del cuerpo estudiantil la información relativa a su gestión, asegurando el cumplimiento del principio de transparencia activa y pasiva estipulado en el Artículo 89 de los Estatutos.
 
 ## I. De las Actas y Sesiones
 
@@ -62,7 +62,7 @@ other-links:
 
 **Art. 12** Cualquier miembro del cuerpo estudiantil podrá solicitar información adicional no publicada enviando un correo electrónico dirigido a cai@caiuc.cl o a la Secretaría General. La respuesta deberá ser entregada en un plazo no mayor a **10 días hábiles**.
 
-**Art. 13** Para asegurar el traspaso de información (Art. 86, inc. 2), al finalizar el periodo, el Comité Ejecutivo saliente deberá entregar un «Informe de Traspaso» o consolidado en el repositorio, garantizando que los accesos, claves y documentos críticos queden en poder de la nueva directiva electa.
+**Art. 13** Para asegurar el traspaso de información (Art. 89, inc. 2), al finalizar el periodo, el Comité Ejecutivo saliente deberá entregar un «Informe de Traspaso» o consolidado en el repositorio, garantizando que los accesos, claves y documentos críticos queden en poder de la nueva directiva electa.
 
 
 ---
